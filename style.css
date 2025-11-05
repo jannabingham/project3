@@ -1,0 +1,171 @@
+/* basic stuff */
+:root {
+    --ink: #19533c;
+    --gold: #9c7a15;
+    --bg: #faf9f6;
+    --muted: #9e906d;
+    --maxw: 1000px;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    margin: 0;
+    padding: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: "Marko One", serif;
+}
+
+/* Headings */
+h1,
+h2,
+h3 {
+    letter-spacing: 0.03em;
+    line-height: 1.2;
+    font-family: "Jacquard 24", serif;
+}
+hr {
+    border: none;
+    height: 2px;
+    background: linear-gradient(to right, transparent, var(--muted), transparent);
+    margin: 2rem 0;
+}
+
+.wrap {
+    max-width: var(--maxw);
+    margin: 0 auto;
+    padding: 1.25rem;
+}
+
+/* readability */
+.prose {
+    font-size: 1rem;
+    line-height: 1.5rem;
+    text-align: left;
+    max-width: 45em;
+}
+.prose p {
+    margin: 1rem 0;
+}
+
+/*  section headers */
+.prose h2 {
+    font-family: "Marko One", serif;
+    font-size: 1.5rem;
+    text-align: center;
+    margin-top: 2rem;
+    margin-bottom: 1rem;
+}
+
+/*  reccomendation titles */
+.prose h3 {
+    font-family: "Jacquard 24", serif;
+    font-size: 2.5rem;
+    margin-top: 1.5rem;
+    margin-bottom: 0.5rem;
+    text-shadow: 4px 2px 2px #000;
+}
+
+.prose a {
+    color: var(--gold);
+    text-decoration: none;
+}
+.prose a:hover {
+    opacity: 0.5;
+}
+
+/* site header */
+.site-header {
+    background: linear-gradient(180deg, #113826, #0b1f17);
+    color: white;
+    padding: 2rem 0;
+    border-bottom: 4px solid var(--gold);
+}
+.site-header h1 {
+    margin: 0 0 0.25rem 0;
+    font-size: 4.5rem;
+    font-weight: 400;
+    font-family: "Jacquard 24", serif;
+}
+.kicker {
+    color: #e7e7e7;
+    margin: 0;
+}
+
+/* attractions */
+.attraction {
+    margin: 1.5rem 0 2rem;
+    font-size: 1rem;
+}
+.attraction figure {
+    margin: 0.75rem 0;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    border-radius: 0.5rem;
+    border: 2px solid rgba(0, 0, 0, 0.06);
+}
+
+/* FLOAT HERE JANNA */
+.float-right {
+    float: right;
+    width: clamp(500px, 55%, 700px);
+    margin: 0.25rem 0 1rem 1.5rem;
+}
+
+.clear {
+    clear: both;
+}
+
+/* footer */
+.site-footer {
+    margin-top: 2rem;
+    font-size: 1rem;
+    padding: 1.5rem 0 2.5rem;
+    border-top: 4px solid var(--gold);
+    background: #fff;
+}
+.site-footer p {
+    margin: 0.25rem 0 1rem;
+}
+.site-footer h2 {
+    font-size: 1.3rem;
+    margin: 0 0 0.5rem 0;
+    font-weight: 600;
+}
+.credits ul {
+    list-style: disc;
+    padding-left: 1.25rem;
+    font-family: "Marko One", serif;
+    margin: 0;
+}
+.credits li {
+    margin: 0.5rem 0;
+    color: var(--muted);
+}
+.credits a {
+    color: var(--ink);
+    border-bottom: 1px solid var(--ink);
+}
+
+/* polish */
+.fun-facts li {
+    margin-bottom: 2rem;
+    line-height: 1.6;
+}
+
+main.wrap {
+    display: block;
+}
+.prose figure figcaption {
+    font-size: 0.9rem;
+    color: var(--muted);
+    margin-top: 0.35rem;
+}
